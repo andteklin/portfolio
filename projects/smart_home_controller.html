@@ -27,17 +27,16 @@
 							<ul>
 								<li><a href="../index.html">Home</a></li>
 								<li>
-									<a href="#">Projects</a>
+									<a href="../index.html#projects">Projects</a>
 									<ul>
 										<li><a href="lord_of_the_strings.html">Lord of the Strings</a></li>
 										<li><a href="PiPacer.html">PiPacer</a></li>
 										<li><a href="smart_home_controller.html">Smart Home Controller</a></li>
-										<li><a href="#">Pegatonix (coming soon!)</a></li>
 										<li>
-											<a href="#">For churches</a>
+											<a href="../music_av.html">For churches</a>
 											<ul>
-												<li><a href="#">SetFlow</a></li>
-												<li><a href="#">PPT-to-OBS Control</a></li>
+												<li><a href="https://github.com/andteklin/setflow" target="_blank" rel="noopener">SetFlow</a></li>
+												<li><a href="https://github.com/andteklin/PPT-to-OBS-cmd" target="_blank" rel="noopener">PPT-to-OBS Control</a></li>
 											</ul>
 										</li>
 									</ul>
@@ -70,19 +69,15 @@
 											<li><strong>Language</strong>MicroPython</li>
 											<li><strong>Report date</strong>May 16, 2026</li>
 										</ul>
-										<p class="pp-todo"><small>TODO: Confirm the full course title for SYSEN 5410 and whether it is acceptable to list it here.</small></p>
 									</section>
 
 									<section>
 										<h3>Sections</h3>
 										<ul class="links">
 											<li><a href="#intro">Introduction</a></li>
-											<li><a href="#my-contributions">My Contributions</a></li>
 											<li><a href="#architecture">System Architecture</a></li>
 											<li><a href="#hardware">Hardware</a></li>
 											<li><a href="#software">Software</a></li>
-											<li><a href="#demo">Demonstration</a></li>
-											<li><a href="#results">Testing and Results</a></li>
 											<li><a href="#conclusion">Conclusion and Future Work</a></li>
 										</ul>
 									</section>
@@ -97,10 +92,8 @@
 									<article>
 										<header>
 											<h2>Smart Home Controller</h2>
-											<p>SYSEN 5410 Final Project</p>
+											<p>A two-Pico smart thermostat and lighting controller</p>
 										</header>
-
-										<p class="pp-todo"><strong>TODO:</strong> Write a one-line tagline for the header above (replaces the placeholder "SYSEN 5410 Final Project").</p>
 
 										<span class="video featured"><iframe src="https://www.youtube.com/embed/_MRbnAwvUnI" title="Smart Home Controller Demo" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></span>
 
@@ -114,12 +107,6 @@
 												<p>The primary motivation for the system came from the limitations of controlling smart home lighting appliances. Specifically, it is difficult to find a consumer-brand smart wall switch that does not require hot-wiring directly into the wall. The ecosystem surrounding the Raspberry Pi Pico 2 W microcontroller only requires 5V DC power for general operation, making it suitable for plugging the system into a wall outlet with an AC adapter. This inspired me to build a system with physical control of smart home lighting like TP-Link bulbs, bridging the gap between fully digital control of the lights and analog control of the lights via a wall switch.</p>
 											</blockquote>
 											<span class="pp-source">From my final report, Section 1 (p. 1)</span>
-											<p class="pp-todo"><strong>TODO:</strong> Write a 2&ndash;3 sentence recruiter-facing overview (what it does, why you built it, the main engineering challenge) to replace or sit above these excerpts. The report's Section 1 (p. 1) has the material to adapt.</p>
-										</section>
-
-										<section class="pp-section" id="my-contributions">
-											<h3>My Contributions</h3>
-											<p class="pp-todo"><strong>TODO:</strong> This was an individual project, so describe your own role and decisions in your own words: hardware design and wiring, firmware for both Picos, the control algorithm and filtering, UDP communication, and system testing. Pointing to specific design decisions (e.g. report &sect;3.1 on rate-limiting the LCD, &sect;3.2.2 on predictive cutoff and hysteresis) makes this section far stronger than a list of tasks.</p>
 										</section>
 
 										<section class="pp-section" id="architecture">
@@ -130,7 +117,6 @@
 												</a>
 												<figcaption>Figure 1: System Diagram (click to open full size)</figcaption>
 											</figure>
-											<p class="pp-todo"><strong>TODO:</strong> Add alt-text/short caption approved by you if you want a different description than the one currently used for screen readers.</p>
 
 											<blockquote class="pp-excerpt">
 												<p>There are two subsystems: one that controls lighting, and one that controls climate.</p>
@@ -146,7 +132,6 @@
 												</blockquote>
 												<span class="pp-source">From my final report, Section 2.3 (p. 5)</span>
 											</details>
-											<p class="pp-todo"><strong>TODO:</strong> Write a short "how the pieces fit together" paragraph for a non-specialist reader, walking through one user action end to end (e.g. turning the setpoint knob to the heater switching on).</p>
 										</section>
 
 										<section class="pp-section" id="hardware">
@@ -228,7 +213,6 @@
 												</div>
 												<span class="pp-source">Table 2, final report p. 5</span>
 											</details>
-											<p class="pp-todo"><strong>TODO:</strong> Write a short note on the hardware design decision you are proudest of (e.g. relay isolation, insulated-pouch test setup) and any wiring or debugging problems you hit. The report (&sect;2) describes what was built but not what went wrong.</p>
 										</section>
 
 										<section class="pp-section" id="software">
@@ -289,18 +273,6 @@ if not heater_on and temp <= setpoint - HEAT_ON_DELTA:
 												</blockquote>
 												<span class="pp-source">From my final report, Section 4.6 (p. 11)</span>
 											</details>
-
-											<p class="pp-todo"><strong>TODO:</strong> Adapt &sect;3.2.2 (p. 9) and &sect;3.1 (p. 6) into one short recruiter-facing paragraph naming the design decisions you personally made (predictive cutoff, hysteresis, rate-limited LCD updates) and why.</p>
-										</section>
-
-										<section class="pp-section" id="demo">
-											<h3>Demonstration</h3>
-											<p class="pp-todo"><strong>TODO:</strong> Write a short introduction to the demo (what the viewer will see and when, e.g. timestamps for the button/brightness control and the heater reaching the setpoint).</p>
-										</section>
-
-										<section class="pp-section" id="results">
-											<h3>Testing and Results</h3>
-											<p class="pp-todo"><strong>TODO:</strong> The final report does not contain a testing or results section, so no measurements are shown here. If you have data (temperature vs. time plots with the heater on/off, setpoint tracking, UDP latency, button debounce behavior), add the plots and write a few sentences on what they show.</p>
 										</section>
 
 										<section class="pp-section" id="conclusion">
@@ -324,74 +296,47 @@ if not heater_on and temp <= setpoint - HEAT_ON_DELTA:
 				</section>
 
 			<!-- Footer -->
-				<div id="footer">
-					<div class="container">
-						<div class="row">
-							<section class="col-3 col-6-narrower col-12-mobilep">
-								<h3>Links to Stuff</h3>
-								<ul class="links">
-									<li><a href="#">Mattis et quis rutrum</a></li>
-									<li><a href="#">Suspendisse amet varius</a></li>
-									<li><a href="#">Sed et dapibus quis</a></li>
-									<li><a href="#">Rutrum accumsan dolor</a></li>
-									<li><a href="#">Mattis rutrum accumsan</a></li>
-									<li><a href="#">Suspendisse varius nibh</a></li>
-									<li><a href="#">Sed et dapibus mattis</a></li>
-								</ul>
-							</section>
-							<section class="col-3 col-6-narrower col-12-mobilep">
-								<h3>More Links to Stuff</h3>
-								<ul class="links">
-									<li><a href="#">Duis neque nisi dapibus</a></li>
-									<li><a href="#">Sed et dapibus quis</a></li>
-									<li><a href="#">Rutrum accumsan sed</a></li>
-									<li><a href="#">Mattis et sed accumsan</a></li>
-									<li><a href="#">Duis neque nisi sed</a></li>
-									<li><a href="#">Sed et dapibus quis</a></li>
-									<li><a href="#">Rutrum amet varius</a></li>
-								</ul>
-							</section>
-							<section class="col-6 col-12-narrower">
-								<h3>Get In Touch</h3>
-								<form>
-									<div class="row gtr-50">
-										<div class="col-6 col-12-mobilep">
-											<input type="text" name="name" id="name" placeholder="Name" />
-										</div>
-										<div class="col-6 col-12-mobilep">
-											<input type="email" name="email" id="email" placeholder="Email" />
-										</div>
-										<div class="col-12">
-											<textarea name="message" id="message" placeholder="Message" rows="5"></textarea>
-										</div>
-										<div class="col-12">
-											<ul class="actions">
-												<li><input type="submit" class="button alt" value="Send Message" /></li>
-											</ul>
-										</div>
-									</div>
-								</form>
-							</section>
-						</div>
+			<div id="footer">
+				<div class="container">
+					<div class="row">
+						<section class="col-6 col-12-mobilep">
+							<h3>Explore</h3>
+							<ul class="links">
+								<li><a href="../index.html">Home</a></li>
+								<li><a href="../experience.html">Experience</a></li>
+								<li><a href="../music_av.html">Music &amp; AV</a></li>
+								<li><a href="../about.html">About Me</a></li>
+								<li><a href="../assets/docs/Andrew%20Lin%20Redesigned%20Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+							</ul>
+						</section>
+						<section class="col-6 col-12-mobilep">
+							<h3>Projects</h3>
+							<ul class="links">
+								<li><a href="lord_of_the_strings.html">Lord of the Strings</a></li>
+								<li><a href="PiPacer.html">PiPacer</a></li>
+								<li><a href="smart_home_controller.html">Smart Home Controller</a></li>
+								<li><a href="https://github.com/andteklin/setflow" target="_blank" rel="noopener">SetFlow</a></li>
+								<li><a href="https://github.com/andteklin/PPT-to-OBS-cmd" target="_blank" rel="noopener">PPT-to-OBS Control</a></li>
+							</ul>
+						</section>
+					</div>
+				</div>
+
+				<!-- Icons -->
+					<ul class="icons">
+						<li><a href="https://github.com/andteklin" target="_blank" rel="noopener" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						<li><a href="https://www.linkedin.com/in/andteklin/" target="_blank" rel="noopener" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a href="https://www.youtube.com/@andtektunes" target="_blank" rel="noopener" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
+					</ul>
+
+				<!-- Copyright -->
+					<div class="copyright">
+						<ul class="menu">
+							<li>&copy; 2026 Andrew Lin. All rights reserved</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						</ul>
 					</div>
 
-					<!-- Icons -->
-						<ul class="icons">
-							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-							<li><a href="#" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-							<li><a href="#" class="icon brands fa-google-plus-g"><span class="label">Google+</span></a></li>
-						</ul>
-
-					<!-- Copyright -->
-						<div class="copyright">
-							<ul class="menu">
-								<li>&copy; Untitled. All rights reserved</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-
-				</div>
+			</div>
 
 		</div>
 

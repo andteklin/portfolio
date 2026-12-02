@@ -1,6 +1,6 @@
 /*
 	Shared project case-study styles for the Arcana portfolio.
-	Loaded after main.css by the project pages and experience.html (the latter only uses .pp-todo).
+	Loaded after main.css by the project pages.
 	All rules are scoped under .pp-page or use a pp- prefix so nothing leaks to other pages.
 	(pp- is a historical prefix from PiPacer, the first page built on this system.)
 	Colors/fonts come from Arcana (accent darkolivegreen).
@@ -46,13 +46,6 @@
 .pp-callout h4 { margin-top: 0; }
 .pp-callout ul { margin-bottom: 1em; }
 .pp-callout.pp-team-wide { border-left-color: #bbb; }
-
-.pp-todo {
-	background: #fff8e1;
-	border: dashed 1px #e0a800;
-	border-radius: 3px;
-	padding: 0.1em 0.5em;
-}
 
 /* Results table */
 .pp-page .table-wrapper { overflow-x: auto; margin-bottom: 1.5em; }

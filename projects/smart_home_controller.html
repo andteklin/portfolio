@@ -140,18 +140,14 @@
 										</section>
 
 										<section class="pp-section" id="software">
-											<h3>Engineering Decision</h3>
-											<blockquote class="pp-excerpt">
-												<p>The LIC Pico contains software to process user inputs, sync system state across the Pico and smart bulb, and control the smart bulb over UDP. The main loop is largely event-driven, waiting for user input and/or new temperature readings from the CSAC to update the indicators. This event-driven loop is implemented to prevent quick updates of the I2C display, which fails when too many events are triggered and when it tries to update too quickly. For example, when the potentiometer value changed, the LCD would update at the loop frequency, which is too quick and bottlenecks the I2C bus, eventually causing glitchy characters to appear on the LCD. Thus, the LCD and indicator updates were rate limited as periodic tasks to prevent quick event-driven changes such as changing a potentiometer apart from some resting position.</p>
-											</blockquote>
-											<span class="pp-source">From my final report, Section 3.1 (p. 6)</span>
+											<h3>One engineering decision</h3>
 											<p>Initially, I encountered issues with updating the LCD display, as the I2C bus was being flooded with display update messages, causing messages to be corrupted. Thus, I reduced the speed of the display update so that the microcontroller isn't wasting CPU cycles for updating the display too often.</p>
 										</section>
 
 										<section class="pp-section" id="results">
 											<h3>Testing and Results</h3>
 											<p>During testing, I saw that the temperature sensor was not responding quickly enough to changes in temperature, as the heating pad was heating up the pouch too quickly and the moving average filter used on the temperature sensor was too sluggish. Thus, I reduced the window of the moving average so that it responds more quickly to the latest readings.</p>
-											<p>In addition, I encountered issues with oscillation around the setpoint, where the relay would constantly switch on and off whenever it was at the boundary of heating or cooling near the setpoint error margin. To counter this, I implemented hysteresis at the boundaries so that the controller would have to wait at least 5-10 seconds before committing to another action, and once the heater turns on, it will stay on until it reaches the setpoint again.</p>
+											<p>In addition, I encountered issues with oscillation around the setpoint, where the relay would constantly switch on and off whenever it was at the boundary of heating or cooling near the setpoint error margin. To counter this, I implemented hysteresis at the boundaries so that the controller would have to wait at least 5-10 seconds before committing to another action (turning on or off), and once the heater turns on, it will stay on until it reaches the setpoint again.</p>
 										</section>
 
 										<section class="pp-section" id="conclusion">

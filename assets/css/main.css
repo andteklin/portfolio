@@ -3419,3 +3419,78 @@ input, select, textarea {
 			font-size: 0.8em;
 			color: #999;
 		}
+
+/* Keyboard navigation, contrast and responsive layout */
+html { scroll-padding-top: calc(var(--header-height, 10rem) + 1rem); }
+main { display: block; overflow-wrap: anywhere; }
+main .row > * { min-width: 0; }
+.image img { height: auto; }
+header p, #footer .icons a, #footer .copyright, .video-vertical .video-caption { color: #595959; }
+.button, .wrapper.style3 { background-color: #3d6120; }
+.wrapper.style3 .button:hover { color: #365322 !important; }
+main p a:not(.button) { text-decoration: underline; border: 0; }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+	outline: 3px solid #004a99;
+	outline-offset: 2px;
+	box-shadow: 0 0 0 6px white;
+}
+.skip-link {
+	position: fixed;
+	top: 0.5rem;
+	left: 0.5rem;
+	z-index: 10003;
+	padding: 0.5em 1em;
+	background: white;
+	transform: translateY(-150%);
+}
+.skip-link:focus { transform: none; }
+
+/* Desktop menu stays in the document so keyboard and pointer users share the links. */
+#nav > ul > li:not(.dismissed):is(:hover, :focus-within) > ul {
+	display: block;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 16em;
+	max-height: calc(100vh - var(--header-height, 10rem));
+	overflow-y: auto;
+	margin: 0;
+	padding: 0.5em;
+	background: #303030;
+	border-radius: 0 0 5px 5px;
+	text-align: left;
+}
+#nav ul ul, #nav ul ul li { list-style: none; margin: 0; padding: 0; }
+#nav ul ul ul { padding-left: 1em; }
+#nav > ul > li ul a { padding: 0.45em 0.6em; color: white; }
+#nav > ul > li ul a:is(:hover, :focus-visible, [aria-current]) { background: #3d6120; text-decoration: underline; }
+#navPanel .link { color: #eee; }
+#titleBar .toggle:before { opacity: 1; }
+#navPanel a:focus-visible { outline: 3px solid white; outline-offset: -4px; }
+
+@media screen and (max-width: 840px) {
+	html { scroll-padding-top: 60px; }
+	/* Keep navigation available if the template script fails to load. */
+	body:not(:has(#titleBar)) #header { display: block; position: static; }
+	body:not(:has(#titleBar)) #nav > ul > li { display: block; margin: 0; }
+	body:not(:has(#titleBar)) #nav > ul > li > ul { display: block; position: static; width: auto; max-height: none; }
+}
+@media screen and (max-width: 736px) {
+	#broadcom .box.post .image, #schindler .box.post .image {
+		float: none;
+		width: min(100%, 22em);
+		margin: 0 auto 1.5em;
+	}
+	#broadcom .box.post .inner, #schindler .box.post .inner { margin-left: 0; }
+	.button { max-width: 100%; white-space: normal; line-height: 1.4; padding: 0.7em 1em; }
+}
+@media (prefers-reduced-motion: reduce) {
+	*, *:before, *:after { transition: none !important; animation: none !important; }
+}
+#titleBar .title { font-size: 1em; margin: 0; line-height: 44px; }
+.side-heading { font-size: 1.2em; }
+.employer { font-size: 1.75em; margin-bottom: 0.25em; }
+@media screen and (max-width: 736px) {
+	.side-heading { font-size: 1em; }
+	.employer { font-size: 1.25em; }
+}

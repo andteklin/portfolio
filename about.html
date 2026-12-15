@@ -4,24 +4,25 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
 		<title>About Me - Andrew Lin's Portfolio</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 	</head>
 	<body class="is-preload">
+		<a class="skip-link" href="#main-content">Skip to content</a>
 		<div id="page-wrapper">
 
 			<!-- Header -->
-				<div id="header">
+				<div id="header" role="banner">
 
 					<!-- Logo -->
 						<h1><a href="index.html" id="logo">Andrew Lin's Portfolio</a></h1>
 
 					<!-- Nav -->
-						<nav id="nav">
+						<nav id="nav" aria-label="Main">
 							<ul>
 								<li><a href="index.html">Home</a></li>
 								<li>
@@ -41,12 +42,14 @@
 								</li>
 								<li><a href="experience.html">Experience</a></li>
 								<li><a href="music_av.html">Music & AV</a></li>
-								<li class="current"><a href="about.html">About Me</a></li>
+								<li class="current"><a aria-current="page" href="about.html">About Me</a></li>
 								<li><a href="assets/docs/Andrew%20Lin%20Redesigned%20Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
 							</ul>
 						</nav>
 
 				</div>
+
+			<main id="main-content" tabindex="-1">
 
 			<!-- Main -->
 				<section class="wrapper style1">
@@ -64,9 +67,10 @@
 											<h3>About Me</h3>
 											<p>I'm a fourth-year Electrical and Computer Engineering student at Cornell. I'm passionate about building innovative solutions at the intersection of hardware and software. My experience spans embedded systems, robotics, and AI hardware engineering, with a focus on creating systems that interact intelligently with humans and the physical world. I'm committed to creating technologies that are practical, accessible, and sustainable.</p>
 											<h4>Watch my introduction video on the right!</h4>
-											
+
 											<h3>Outside of ECE</h3>
-											<p>Outside of my academic and professional interests, I enjoy leading worship through music, playing guitar and piano with my campus ministry and church. I also enjoy fixing computers and repurposing old hardware. These experiences have shaped how I think about teamwork, intentionality, and building technologies that serve people well. If you’d like to learn more about me, feel free to explore this e-portfolio.</p>
+											<p>Outside of my academic and professional interests, I enjoy leading worship through music, playing guitar and piano with my campus ministry and church. I also enjoy fixing computers and repurposing old hardware. These experiences have shaped how I think about teamwork, intentionality, and building technologies that serve people well. If you’d like to learn more about me, feel fere to explore this e-portfolio.</p>
+
 										</article>
 
 								</div>
@@ -84,7 +88,7 @@
 										</div>
 
 										<section>
-											<h3>Meet Andrew</h3>
+											<h3>How I look in real life</h3>
 											<span class="image featured"><img src="images/portrait.jpg" alt="Portrait of Andrew Lin" /></span>
 
 											<footer>
@@ -97,9 +101,10 @@
 						</div>
 					</div>
 				</section>
+			</main>
 
 			<!-- Footer -->
-			<div id="footer">
+			<div id="footer" role="contentinfo">
 				<div class="container">
 					<div class="row">
 						<section class="col-6 col-12-mobilep">
@@ -145,7 +150,6 @@
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
 			<script src="assets/js/browser.min.js"></script>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>

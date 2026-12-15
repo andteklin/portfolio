@@ -4,26 +4,27 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
 		<title>Andrew Lin's Portfolio</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 	</head>
 	<body class="is-preload">
+		<a class="skip-link" href="#main-content">Skip to content</a>
 		<div id="page-wrapper">
 
 			<!-- Header -->
-				<div id="header">
+				<div id="header" role="banner">
 
 					<!-- Logo -->
 						<h1><a href="index.html" id="logo">Andrew Lin's Portfolio</a></h1>
 
 					<!-- Nav -->
-						<nav id="nav">
+						<nav id="nav" aria-label="Main">
 							<ul>
-								<li class="current"><a href="index.html">Home</a></li>
+								<li class="current"><a aria-current="page" href="index.html">Home</a></li>
 								<li>
 									<a href="index.html#projects">Projects</a>
 									<ul>
@@ -48,6 +49,8 @@
 
 				</div>
 
+			<main id="main-content" tabindex="-1">
+
 			<!-- Banner -->
 				<section id="banner">
 					<header>
@@ -57,7 +60,7 @@
 						<br><a href="about.html" class="button">About Me</a>
 					</header>
 				</section>
-			
+
 			<!-- Projects Header -->
 				<section class="wrapper style2" id="projects">
 					<div class="container">
@@ -75,17 +78,17 @@
 							<section class="col-6 col-12-narrower">
 								<div class="box highlight">
 									<img src="images/lord-of-the-strings/web-20250514_233430.jpg" alt="Lord of the Strings robot" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 1em;">
-									<h3>Lord of the Strings</h3>
+									<h3 id="strings-title">Lord of the Strings</h3>
 									<p>A robot that mimics guitar strumming and palm-muting techniques with programmable patterns. Involves hardware timers and PWM control.</p>
-									<a href="projects/lord_of_the_strings.html" class="button">Learn More</a>
+									<a href="projects/lord_of_the_strings.html" class="button" id="strings-link" aria-labelledby="strings-link strings-title">Learn More</a>
 								</div>
 							</section>
 							<section class="col-6 col-12-narrower">
 								<div class="box highlight">
 									<img src="images/pipacer/rainbow.JPG" alt="PiPacer" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 1em;">
-									<h3>PiPacer</h3>
+									<h3 id="pipacer-title">PiPacer</h3>
 									<p>A lighting control system mainly geared towards pacing runners. Involves UI design and real-time performance characterization.</p>
-									<a href="projects/PiPacer.html" class="button">Learn More</a>
+									<a href="projects/PiPacer.html" class="button" id="pipacer-link" aria-labelledby="pipacer-link pipacer-title">Learn More</a>
 								</div>
 							</section>
 						</div>
@@ -109,7 +112,7 @@
 							<section class="col-6 col-12-narrower">
 								<div class="box post">
 									<div class="outer">
-										<h2 style="margin-bottom: 0.25em;">Broadcom</h2>
+										<h3 class="employer">Broadcom</h3>
 										<h4 style="margin-top: 0;">Hardware Engineer Summer Contractor</h4>
 										<p>This past summer, I had a cool opportunity to work in the <b>APD Systems Lab</b> validating
 											ASICs for AI workloads and assisting with board prototyping and development.
@@ -120,7 +123,7 @@
 							<section class="col-6 col-12-narrower">
 								<div class="box post">
 									<div class="outer">
-										<h2 style="margin-bottom: 0.25em;">Schindler Elevator Corporation (EPCO)</h2>
+										<h3 class="employer">Schindler Elevator Corporation (EPCO)</h3>
 										<h4 style="margin-top: 0;">Electrical Engineer Intern</h4>
 										<p>At <b>EPCO (Elevator Products Corporation)</b>, I worked alongside manufacturing, engineering, and field service teams
 											to prototype a new car operating panel (COP) and streamlined validation processes for elevator position indicators (PIs).
@@ -141,9 +144,10 @@
 						</header>
 					</div>
 				</section>
+			</main>
 
 			<!-- Footer -->
-			<div id="footer">
+			<div id="footer" role="contentinfo">
 				<div class="container">
 					<div class="row">
 						<section class="col-6 col-12-mobilep">
@@ -189,7 +193,6 @@
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
 			<script src="assets/js/browser.min.js"></script>
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
